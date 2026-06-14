@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Leave Management | Statistics</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/chart.umd.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand"><div class="brand-mark">EL</div> Employee Leave</div>
+      <nav class="nav">
+        <a href="/dashboard">Dashboard</a>
+        <a href="/employees">Employees</a>
+        <a href="/leaves">My Leaves</a>
+        <a href="/admin-leaves">Approvals</a>
+        <a href="/statistics">Statistics</a>
+        <button data-logout>Logout</button>
+      </nav>
+    </div>
+
+    <section class="panel pad">
+      <h2>Statistics Module</h2>
+      <p class="helper">Monthly leave statistics, approved vs rejected breakdown, and department-wise leave activity.</p>
+      <div class="chart-grid">
+        <div class="card"><canvas id="monthlyChart"></canvas></div>
+        <div class="card"><canvas id="approvalChart"></canvas></div>
+        <div class="card" style="grid-column: 1 / -1;"><canvas id="departmentChart"></canvas></div>
+      </div>
+    </section>
+  </div>
+  <script src="/js/config.js"></script>
+  <script src="/js/statistics.js"></script>
+</body>
+</html>

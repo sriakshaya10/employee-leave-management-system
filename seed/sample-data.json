@@ -1,0 +1,31 @@
+{
+  "employees": [
+    {
+      "employeeId": "EMP-100001",
+      "name": "Aman Shah",
+      "email": "admin@company.com",
+      "password": "Admin@123",
+      "department": "HR",
+      "designation": "HR Manager",
+      "role": "admin"
+    },
+    {
+      "employeeId": "EMP-100002",
+      "name": "Priya Verma",
+      "email": "priya@company.com",
+      "password": "Employee@123",
+      "department": "Finance",
+      "designation": "Accountant",
+      "role": "employee"
+    },
+    {
+      "employeeId": "EMP-100003",
+      "name": "Rahul Mehta",
+      "email": "rahul@company.com",
+      "password": "Employee@123",
+      "department": "IT",
+      "designation": "Software Engineer",
+      "role": "employee"
+    }
+  ]
+}

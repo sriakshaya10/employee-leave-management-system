@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Leave Management | Leave Approvals</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand"><div class="brand-mark">EL</div> Employee Leave</div>
+      <nav class="nav">
+        <a href="/dashboard">Dashboard</a>
+        <a href="/employees">Employees</a>
+        <a href="/leaves">My Leaves</a>
+        <a href="/admin-leaves">Approvals</a>
+        <a href="/statistics">Statistics</a>
+        <button data-logout>Logout</button>
+      </nav>
+    </div>
+
+    <section class="panel pad">
+      <h2>Leave Approval Module</h2>
+      <p class="helper">Approve or reject pending requests with remarks. Approval history is stored in MongoDB.</p>
+      <div class="message" data-admin-leave-message></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Leave ID</th><th>Employee</th><th>Department</th><th>Type</th><th>Period</th><th>Status</th><th>Approved By</th><th>Remarks</th><th>Actions</th>
+            </tr>
+          </thead>
+          <tbody data-admin-leave-table></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+  <script src="/js/config.js"></script>
+  <script src="/js/admin-leaves.js"></script>
+</body>
+</html>

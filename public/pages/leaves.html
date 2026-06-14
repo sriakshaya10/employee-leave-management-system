@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Leave Management | My Leaves</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand"><div class="brand-mark">EL</div> Employee Leave</div>
+      <nav class="nav">
+        <a href="/dashboard">Dashboard</a>
+        <a href="/employees">Employees</a>
+        <a href="/leaves">My Leaves</a>
+        <a href="/admin-leaves">Approvals</a>
+        <a href="/statistics">Statistics</a>
+        <button data-logout>Logout</button>
+      </nav>
+    </div>
+
+    <section class="grid-2">
+      <div class="panel pad">
+        <h2 data-leave-form-title>Apply Leave</h2>
+        <form class="form-grid" data-leave-form>
+          <div class="field"><label>Leave Type</label><select name="leaveType"><option value="Casual Leave">Casual Leave</option><option value="Sick Leave">Sick Leave</option><option value="Earned Leave">Earned Leave</option><option value="Unpaid Leave">Unpaid Leave</option></select></div>
+          <div class="field"><label>From Date</label><input type="date" name="fromDate" required></div>
+          <div class="field"><label>To Date</label><input type="date" name="toDate" required></div>
+          <div class="field" style="grid-column: 1 / -1;"><label>Reason</label><textarea name="reason" required></textarea></div>
+          <button type="submit" class="btn btn-primary" data-leave-submit-button>Apply</button>
+          <button type="button" class="btn" data-leave-reset-button>Reset</button>
+        </form>
+        <div class="message" data-leave-message></div>
+      </div>
+
+      <div class="panel pad">
+        <h2>Leave History</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Leave ID</th><th>Type</th><th>From</th><th>To</th><th>Reason</th><th>Status</th><th>Approved By</th><th>Remarks</th><th>Actions</th>
+              </tr>
+            </thead>
+            <tbody data-leave-table></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="/js/config.js"></script>
+  <script src="/js/leaves.js"></script>
+</body>
+</html>

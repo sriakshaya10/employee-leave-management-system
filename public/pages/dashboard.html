@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Leave Management | Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand"><div class="brand-mark">EL</div> Employee Leave</div>
+      <nav class="nav">
+        <a href="/dashboard">Dashboard</a>
+        <a href="/employees">Employees</a>
+        <a href="/leaves">My Leaves</a>
+        <a href="/admin-leaves">Approvals</a>
+        <a href="/statistics">Statistics</a>
+        <button data-logout>Logout</button>
+      </nav>
+    </div>
+
+    <section class="hero">
+      <div class="panel pad">
+        <h1 class="hero-title" data-dashboard-title>Dashboard</h1>
+        <p class="hero-copy" data-dashboard-copy>Welcome <strong data-user-name></strong>. Review employee and leave activity through live summary cards and administrative reporting.</p>
+      </div>
+      <div class="panel pad">
+        <h2>System Snapshot</h2>
+        <p class="helper">All metrics update directly from MongoDB collections.</p>
+      </div>
+    </section>
+
+    <section class="summary-grid" data-summary></section>
+  </div>
+  <script src="/js/config.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

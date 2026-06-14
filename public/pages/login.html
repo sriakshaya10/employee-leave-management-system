@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Leave Management | Login</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-page="login">
+  <main class="auth-shell">
+    <section class="panel auth-card">
+      <div class="auth-visual">
+        <div class="brand"><div class="brand-mark">EL</div> Employee Leave</div>
+        <h1 class="hero-title">Employee Leave Portal</h1>
+      </div>
+      <div class="auth-form">
+        <h2>Login</h2>
+        <p class="helper">Access the system with your registered employee account.</p>
+        <form class="auth-grid" data-auth-form>
+          <div class="field">
+            <label>Email</label>
+            <input type="email" name="email" required>
+          </div>
+          <div class="field">
+            <label>Password</label>
+            <input type="password" name="password" required>
+          </div>
+          <button class="btn btn-primary" type="submit">Login</button>
+          <a class="btn" href="/register">Create account</a>
+        </form>
+        <div class="message" data-message></div>
+      </div>
+    </section>
+  </main>
+  <script src="/js/config.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
